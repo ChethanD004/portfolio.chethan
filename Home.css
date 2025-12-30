@@ -1,0 +1,144 @@
+/* =========================
+   MAIN HOME SECTION
+========================= */
+.home {
+  height: 100vh;                     /* full screen */
+  display: flex;
+  justify-content: center;           /* horizontal center */
+  align-items: flex-start;           /* TOP alignment */
+
+  padding: 120px 8% 0;               /* top spacing */
+  color: #ffffff;
+
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+    radial-gradient(circle at top center, rgba(79, 195, 247, 0.35), transparent 60%),
+    linear-gradient(135deg, #050b1a, #081a33, #0b2a4a);
+
+  position: relative;
+  overflow: hidden;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  box-sizing: border-box;
+}
+
+/* SUBTLE TECH GRID OVERLAY */
+.home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.04),
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px,
+      transparent 80px
+    );
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+/* =========================
+   CONTENT WRAPPER
+========================= */
+.home-content {
+  max-width: 900px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   TEXT STYLING
+========================= */
+.text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.text h1 span {
+  color: #5ecbff;
+}
+
+.text h2 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 35px;
+  color: #cbd5e1;
+}
+
+.text p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  color: #e5e7eb;
+}
+
+/* =========================
+   BUTTON CONTAINER
+========================= */
+.home-button {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* =========================
+   TRANSPARENT BUTTONS
+========================= */
+.primary-btn,
+.second-btn {
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  background: transparent;
+
+  border: 2px solid #5ecbff;
+  color: #5ecbff;
+
+  transition: all 0.35s ease;
+}
+
+/* HOVER EFFECT — FULL COLOR CHANGE */
+.primary-btn:hover,
+.second-btn:hover {
+  background: linear-gradient(135deg, #2563eb, #4fc3f7);
+  color: #ffffff;
+  border-color: transparent;
+
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(79, 195, 247, 0.45);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .home {
+    padding-top: 90px;               /* better mobile spacing */
+  }
+
+  .text h1 {
+    font-size: 36px;
+  }
+
+  .text h2 {
+    font-size: 22px;
+  }
+
+  .home-button {
+    flex-direction: column;
+  }
+}
+
+/* =========================
+   GLOBAL FIX (IMPORTANT)
+========================= */
+body {
+  margin: 0;
+  overflow-x: hidden;
+}

@@ -1,0 +1,61 @@
+.contact {
+  height: 100vh;              /* lock section to viewport */
+  box-sizing: border-box;     /* include padding in height */
+  overflow: hidden;           /* prevent scrolling */
+
+  padding: 80px 8% 40px;      /* reduced padding */
+
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+    radial-gradient(circle at top center, rgba(79, 195, 247, 0.35), transparent 60%),
+    linear-gradient(135deg, #050b1a, #081a33, #0b2a4a);
+
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #ebe9e9;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  color: #0d6efd;
+}
+
+.contact p {
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: #f3f3f3;
+}
+
+.contact-item a {
+  text-decoration: none;
+  color: #0d6efd;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #66b2ff;
+}
+
+@media (min-width: 768px) {
+  .contact-info {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
